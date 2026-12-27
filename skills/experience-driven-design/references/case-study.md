@@ -2,18 +2,6 @@
 
 How the current site design came together over four days of Claude Code sessions, 24 to 27 December 2026. The prompts are quoted from the session history, with typos tidied and long ones trimmed.
 
-## Where the ideas came from
-
-| Reference | What was taken from it |
-|---|---|
-| [Kimi K3.1 Pro launch page](https://www.kimi.ai/blog/kimi-k3-1-pro) | An intro that plays as one continuous scene, and full-screen page transitions |
-| [himanshusangshetti.com](https://himanshusangshetti.com/) | Text that arrives in stages, a scroll-driven layout, and the GitHub activity graph |
-| moonshot.ai | The dark, black-and-white, "classy" mood that replaced the green galaxy |
-| [Baseten Labs articles](https://labs.baseten.co/articles/running-multi-lora-rl-inference-at-scale) | The font, the article outline on the side, and the reading layout for blog posts |
-| My own desk (iPhone photos) | The interactive 3D `/desk` page |
-
-The rule throughout was to borrow the idea and not the look. One prompt says it directly: "take some more references / inspiration from this without copying its original style".
-
 ## The prompts
 
 **1. Starting point: the landing intro**
